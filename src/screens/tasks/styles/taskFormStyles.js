@@ -1,0 +1,101 @@
+import { StyleSheet } from 'react-native';
+import theme from '../../../theme';
+
+const styles = StyleSheet.create({
+	safe: { flex: 1, backgroundColor: theme.colors.background },
+	scroll: { flex: 1 },
+	container: {
+		padding: theme.spacing.md,
+		paddingBottom: theme.spacing.xxl,
+	},
+	center: {
+		flex: 1,
+		alignItems: 'center',
+		justifyContent: 'center',
+		backgroundColor: theme.colors.background,
+	},
+	formGroup: { marginBottom: theme.spacing.sm },
+	fieldLabel: {
+		...theme.typography.bodySmall,
+		color: theme.colors.muted,
+		marginBottom: 4,
+	},
+	input: {
+		backgroundColor: theme.colors.surface,
+		borderWidth: 1,
+		borderColor: theme.colors.border,
+		borderRadius: theme.radius.md,
+		paddingHorizontal: theme.spacing.md,
+		paddingVertical: 10,
+		color: theme.colors.text,
+		fontSize: 14,
+	},
+	textArea: { minHeight: 100, paddingTop: 10 },
+	row: { flexDirection: 'row', gap: theme.spacing.sm },
+	selectBtn: {
+		flexDirection: 'row',
+		alignItems: 'center',
+		justifyContent: 'space-between',
+		backgroundColor: theme.colors.surface,
+		borderWidth: 1,
+		borderColor: theme.colors.border,
+		borderRadius: theme.radius.md,
+		paddingHorizontal: theme.spacing.md,
+		paddingVertical: 10,
+	},
+	selectBtnText: { color: theme.colors.text, fontSize: 14, flex: 1 },
+	selectBtnLocked: {
+		borderColor: theme.colors.accent + '55',
+		backgroundColor: theme.colors.accent + '11',
+	},
+	pickerList: {
+		backgroundColor: theme.colors.card,
+		borderWidth: 1,
+		borderColor: theme.colors.border,
+		borderRadius: theme.radius.md,
+		marginTop: 4,
+		overflow: 'hidden',
+	},
+	pickerListScroll: {
+		backgroundColor: theme.colors.card,
+		borderWidth: 1,
+		borderColor: theme.colors.border,
+		borderRadius: theme.radius.md,
+		marginTop: 4,
+		maxHeight: 200,
+	},
+	pickerItem: {
+		paddingVertical: 10,
+		paddingHorizontal: theme.spacing.md,
+		borderBottomWidth: 1,
+		borderBottomColor: theme.colors.border,
+	},
+	pickerItemActive: { backgroundColor: theme.colors.accent + '22' },
+	pickerItemText: { color: theme.colors.text, fontSize: 14 },
+	pickerItemTextActive: { color: theme.colors.accent, fontWeight: '600' },
+	actions: {
+		flexDirection: 'row',
+		gap: theme.spacing.sm,
+		marginTop: theme.spacing.lg,
+	},
+	cancelBtn: {
+		flex: 1,
+		paddingVertical: 12,
+		borderRadius: theme.radius.md,
+		borderWidth: 1,
+		borderColor: theme.colors.border,
+		alignItems: 'center',
+	},
+	cancelText: { color: theme.colors.muted, fontWeight: '600', fontSize: 15 },
+	submitBtn: {
+		flex: 2,
+		paddingVertical: 12,
+		borderRadius: theme.radius.md,
+		backgroundColor: theme.colors.accent,
+		alignItems: 'center',
+	},
+	submitText: { color: '#fff', fontWeight: '600', fontSize: 15 },
+	pickerRow: { width: '100%' },
+});
+
+export default styles;
